@@ -4,23 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18057490454"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18057490454"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
 
-  gtag('config', 'AW-18057490454');
-</script>
-<!-- Event snippet for Submit lead form conversion page -->
-<script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18057490454/CSjOCNzs9r8cEJbgvaJD',
-      'value': 1.0,
-      'currency': 'INR'
-  });
-</script>
+        gtag('config', 'AW-18057490454');
+    </script>
+    <!-- Event snippet for Submit lead form conversion page -->
+    <script>
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18057490454/CSjOCNzs9r8cEJbgvaJD',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    </script>
 
     <title>Best Dermatologists & Skin Specialists in Sarabha Nagar | Oliva Clinic</title>
     <meta name="google-site-verification" content="crh9lVppLnxg5_w7_npxrji7GJsGA4gcm2X4WsQPvmQ" />
@@ -177,15 +177,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RDY17B165J"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RDY17B165J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
 
-  gtag('config', 'G-RDY17B165J');
-</script>
+        gtag('config', 'G-RDY17B165J');
+    </script>
     <style>
         * {
             margin: 0;
@@ -1904,13 +1904,13 @@
 
 
     <script>
-       
-        const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw4bxX_N1xP7EbYTMDZd4My0TBQdGgXQw6p1UVG5KGL45O2H3pkW9kWmH1i4L3iwwo0/exec"; 
+
+        const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyQxNNTjydMBJVFNcimfb_7J9Q-oPcY2BoSnzNX0fR9OFLUqMCVQXDo8CvOFYqkCdQEgw/exec";
 
         window.addEventListener('DOMContentLoaded', () => {
             const form = document.getElementById('appointmentForm');
             if (form) {
-                form.addEventListener('submit', function(event) {
+                form.addEventListener('submit', function (event) {
                     event.preventDefault();
 
                     const submitBtn = form.querySelector('.submit-btn');
@@ -1930,24 +1930,24 @@
 
                     fetch(APP_SCRIPT_URL, {
                         method: 'POST',
-                        mode: 'no-cors', 
+                        mode: 'no-cors',
                         headers: {
                             'Content-Type': 'application/json'
                         },
                         body: JSON.stringify(payload)
                     })
-                    .then(response => {
-                        alert("Appointment submitted successfully! Your data has been saved to Google Sheets.");
-                        form.reset();
-                    })
-                    .catch(error => {
-                        console.error('Error submitting form:', error);
-                        alert("There was an error submitting your appointment. Please try again.");
-                    })
-                    .finally(() => {
-                        submitBtn.innerText = originalBtnText;
-                        submitBtn.disabled = false;
-                    });
+                        .then(response => {
+                            alert("Appointment submitted successfully! Your data has been saved to Google Sheets.");
+                            form.reset();
+                        })
+                        .catch(error => {
+                            console.error('Error submitting form:', error);
+                            alert("There was an error submitting your appointment. Please try again.");
+                        })
+                        .finally(() => {
+                            submitBtn.innerText = originalBtnText;
+                            submitBtn.disabled = false;
+                        });
                 });
             }
         });
